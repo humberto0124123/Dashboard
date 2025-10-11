@@ -70,3 +70,12 @@ Não é necessária nenhuma instalação de dependências ou processo de build.
   * **Cores e Estilos:** Todas as variáveis de cor, fontes e espaçamentos podem ser facilmente modificadas no arquivo `style.css`.
   * **Ícones:** Para alterar os ícones, basta consultar a biblioteca do [Font Awesome](https://fontawesome.com/icons) e substituir as classes no arquivo `index.html`.
   * **Gráficos:** Atualmente, os gráficos são imagens estáticas (`.png`). Para torná-los dinâmicos, você pode integrar uma biblioteca de gráficos como [Chart.js](https://www.chartjs.org/) ou [ApexCharts](https://apexcharts.com/).
+  * Com certeza\! Baseado nos seus arquivos `index.html` e `style.css`, preparei um README.md completo e bem estruturado para o seu repositório no GitHub.
+
+
+## ✒️ Autor
+
+**[Humberto Correia Moreira Neto]**
+
+  - **GitHub**: https://github.com/humberto0124123
+  
