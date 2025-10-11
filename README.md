@@ -1,6 +1,3 @@
-Claro\! Baseado nos arquivos HTML e CSS que você forneceu, aqui está uma sugestão de README para o seu projeto no GitHub.
-
------
 
 # Dashboard de Inventário - Bob's Inventory
 
